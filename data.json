@@ -1,32 +1,32 @@
 [
   {
     "full_name": "mattermost/mattermost",
-    "stargazers_count": 39827,
-    "open_issues_count": 1154,
-    "forks_count": 9156
+    "stargazers_count": 39839,
+    "open_issues_count": 1163,
+    "forks_count": 9159
   },
   {
     "full_name": "pterm/pterm",
     "stargazers_count": 5572,
-    "open_issues_count": 76,
-    "forks_count": 231
+    "open_issues_count": 67,
+    "forks_count": 233
   },
   {
     "full_name": "libp2p/go-libp2p",
     "stargazers_count": 6916,
-    "open_issues_count": 347,
-    "forks_count": 1310
+    "open_issues_count": 350,
+    "forks_count": 1309
   },
   {
     "full_name": "AppFlowy-IO/AppFlowy",
-    "stargazers_count": 80128,
-    "open_issues_count": 1019,
-    "forks_count": 6451
+    "stargazers_count": 80269,
+    "open_issues_count": 950,
+    "forks_count": 6463
   },
   {
     "full_name": "open-sauced/open-sauced",
     "stargazers_count": 946,
     "open_issues_count": 0,
-    "forks_count": 1176
+    "forks_count": 1175
   }
 ]

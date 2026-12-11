@@ -1,27 +1,27 @@
 [
   {
     "full_name": "pierridotite/mobile-agent-testers",
-    "stargazers_count": 4050,
-    "open_issues_count": 11,
-    "forks_count": 474
+    "stargazers_count": 4345,
+    "open_issues_count": 10,
+    "forks_count": 502
   },
   {
     "full_name": "agentrhq/webcmd",
-    "stargazers_count": 2806,
-    "open_issues_count": 53,
-    "forks_count": 1525
+    "stargazers_count": 2811,
+    "open_issues_count": 47,
+    "forks_count": 1526
   },
   {
     "full_name": "thecodearcher/limen",
-    "stargazers_count": 597,
-    "open_issues_count": 13,
+    "stargazers_count": 600,
+    "open_issues_count": 12,
     "forks_count": 29
   },
   {
     "full_name": "lvgl/lvgl",
-    "stargazers_count": 25351,
+    "stargazers_count": 25370,
     "open_issues_count": 214,
-    "forks_count": 4482
+    "forks_count": 4491
   },
   {
     "full_name": "Azanul/wuphf-dot-com",
@@ -31,9 +31,9 @@
   },
   {
     "full_name": "resonatehq/resonate",
-    "stargazers_count": 713,
+    "stargazers_count": 714,
     "open_issues_count": 32,
-    "forks_count": 63
+    "forks_count": 62
   },
   {
     "full_name": "openpubkey/openpubkey",
@@ -43,15 +43,15 @@
   },
   {
     "full_name": "dgryski/go-perfbook",
-    "stargazers_count": 10895,
+    "stargazers_count": 10894,
     "open_issues_count": 9,
     "forks_count": 597
   },
   {
     "full_name": "prometheus-operator/prometheus-operator",
-    "stargazers_count": 10003,
-    "open_issues_count": 267,
-    "forks_count": 3909
+    "stargazers_count": 10004,
+    "open_issues_count": 266,
+    "forks_count": 3912
   },
   {
     "full_name": "mlabouardy/komiser",
@@ -99,7 +99,7 @@
     "full_name": "nsqio/nsq",
     "stargazers_count": 25777,
     "open_issues_count": 91,
-    "forks_count": 2883
+    "forks_count": 2884
   },
   {
     "full_name": "Azanul/Sorting-Visualized",
@@ -109,45 +109,45 @@
   },
   {
     "full_name": "questdb/questdb",
-    "stargazers_count": 17586,
-    "open_issues_count": 1676,
-    "forks_count": 1719
+    "stargazers_count": 17603,
+    "open_issues_count": 1691,
+    "forks_count": 1723
   },
   {
     "full_name": "Developer-Y/technical-interviews",
     "stargazers_count": 1283,
-    "open_issues_count": 4,
-    "forks_count": 349
+    "open_issues_count": 6,
+    "forks_count": 351
   },
   {
     "full_name": "mgechev/google-interview-preparation-problems",
-    "stargazers_count": 3287,
+    "stargazers_count": 3284,
     "open_issues_count": 2,
     "forks_count": 480
   },
   {
     "full_name": "AppFlowy-IO/AppFlowy",
-    "stargazers_count": 80128,
-    "open_issues_count": 1019,
-    "forks_count": 6451
+    "stargazers_count": 80269,
+    "open_issues_count": 950,
+    "forks_count": 6463
   },
   {
     "full_name": "dcbuild3r/blockchain-development-guide",
     "stargazers_count": 1339,
     "open_issues_count": 5,
-    "forks_count": 129
+    "forks_count": 128
   },
   {
     "full_name": "abhisheknaiidu/awesome-github-profile-readme",
-    "stargazers_count": 31746,
-    "open_issues_count": 786,
-    "forks_count": 4587
+    "stargazers_count": 31761,
+    "open_issues_count": 796,
+    "forks_count": 4598
   },
   {
     "full_name": "quackduck/devzat",
-    "stargazers_count": 4075,
-    "open_issues_count": 26,
-    "forks_count": 150
+    "stargazers_count": 4076,
+    "open_issues_count": 25,
+    "forks_count": 149
   },
   {
     "full_name": "Azanul/Searching-Visualized",
